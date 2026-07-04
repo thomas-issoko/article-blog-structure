@@ -22,7 +22,7 @@ Ce projet est une page web statique représentant un article de blog complet et 
 - **Visual Studio Code** - Éditeur de code
 - **Images Unsplash** - Image d'illustration intégrée via URL
 
-## ✨ Fonctionnalités
+##  Fonctionnalités
 
 - **Menu de navigation principal** avec liens internes
 - **Article complet** avec :
