@@ -1,4 +1,3 @@
-```markdown
 # 📝 Article de Blog Structuré - Mon Parcours Tech
 
 ## 📌 Description
@@ -23,7 +22,7 @@ Ce projet est une page web statique représentant un article de blog complet et 
 - **Visual Studio Code** - Éditeur de code
 - **Images Unsplash** - Image d'illustration intégrée via URL
 
-##  Fonctionnalités
+## ✨ Fonctionnalités
 
 - **Menu de navigation principal** avec liens internes
 - **Article complet** avec :
@@ -47,7 +46,8 @@ Ce projet est une page web statique représentant un article de blog complet et 
 
 ```
 projet-article-blog/
-└── article.html          # Fichier unique contenant toute la page
+├── article.html          # Page principale de l'article de blog
+└── README.md             # Documentation du projet
 ```
 
 Le projet utilise une image externe hébergée sur Unsplash, aucun dossier `images/` local n'est nécessaire.
@@ -57,13 +57,13 @@ Le projet utilise une image externe hébergée sur Unsplash, aucun dossier `imag
 ### 1. Cloner le repository
 
 ```bash
-git clone  https://github.com/thomas-issoko/projet-article-blog.git
+git clone https://github.com/thomas-issoko/projet-article-blog.git
 ```
 
 ### 2. Ouvrir le projet
 
 ```bash
-cd nom-du-repo
+cd projet-article-blog
 code .
 ```
 
@@ -71,7 +71,7 @@ code .
 
 Ouvrir le fichier `article.html` dans un navigateur web (double-clic depuis l'explorateur de fichiers). Aucune dépendance, serveur ou installation n'est requise. Le projet est 100% statique.
 
-## 🚀 Commandes utiles
+##  Commandes utiles
 
 Commandes Git utilisées pour la gestion de version et la publication :
 
@@ -100,4 +100,3 @@ La page s'ouvre sur un menu de navigation avec le logo du blog et 5 liens. L'art
 ## 👨‍💻 Auteur
 
 Projet réalisé dans le cadre de la formation **Akieni Academy (Full Stack)** par **ISSOKO Thomas**.
-```
